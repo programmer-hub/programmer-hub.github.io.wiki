@@ -1,4 +1,4 @@
-# Welcome to the [Programmer Hub][15] wiki!
+# Welcome to the [Programmer Hub][1] wiki!
 
 ## Progress report
 
@@ -28,8 +28,7 @@ using [Webmaster Tools][4]
     - [x] `404` page
 - [x] Compress images using [Compressor.io][14]
 
-[1]:https://codeclimate.com/github/programmer-hub/programmer-hub.github.io
-[2]:https://codeclimate.com/github/programmer-hub/programmer-hub.github.io
+[1]:http://programmer-hub.github.io/
 [3]:http://getbootstrap.com/
 [4]:https://www.google.com/webmasters/tools/
 [5]:http://yslow.org/
@@ -42,4 +41,3 @@ using [Webmaster Tools][4]
 [12]:https://github.com/scottjehl/Respond/
 [13]:https://www.google.com/analytics/
 [14]:https://compressor.io/compress
-[15]:http://programmer-hub.github.io/
