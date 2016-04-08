@@ -1,6 +1,4 @@
-# Welcome to the [Programmer Hub][1] wiki!
-
-## Progress report
+# Progress report
 
 - [x] [Bootstrap][3] for Front-end
 - [x] Use JavaScript, JQuery
