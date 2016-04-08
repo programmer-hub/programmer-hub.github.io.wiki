@@ -1,4 +1,4 @@
-# Welcome to the programmer-hub.github.io wiki!
+# Welcome to the [Programmer Hub][15] wiki!
 
 ## Progress report
 
@@ -16,7 +16,7 @@ using [Webmaster Tools][4]
   - [x] HTML5 polyfills -
     - [x] [HTML5shiv][11]
     - [x] [Respond.js][12]
-  - [ ] Optional -
+  - [x] Optional -
     - [x] IE classes
     - [x] Old browser warning
     - [x] [Google Analytics][13]
@@ -42,3 +42,4 @@ using [Webmaster Tools][4]
 [12]:https://github.com/scottjehl/Respond/
 [13]:https://www.google.com/analytics/
 [14]:https://compressor.io/compress
+[15]:http://programmer-hub.github.io/
