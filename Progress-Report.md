@@ -1,5 +1,3 @@
-# Progress report
-
 - [x] [Bootstrap][3] for Front-end
 - [x] Use JavaScript, JQuery
 - [x] Basic SEO using `robots.txt` and `sitemap.xml` files, registering on Google
